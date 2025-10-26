@@ -1,15 +1,15 @@
 const parseEnv = () => {
    const envVariables = process.env;
     
-    const rssVariables = Object.entries(envVariables)
+    const variables = Object.entries(envVariables)
         .filter(([key]) => key.startsWith('RSS_'))
         .map(([key, value]) => `${key}=${value}`)
         .join('; ');
  
-    if (rssVariables) {
-        console.log(rssVariables);
+    if (variables) {
+        console.log(variables);
     } else {
-        console.log('Переменные с префиксом RSS_ не найдены');
+        console.log('Variables with RSS_ did not find');
     }
 };
 
